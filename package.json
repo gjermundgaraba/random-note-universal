@@ -10,7 +10,7 @@
   "author": "Gjermund Bjaanes",
   "license": "MIT",
   "dependencies": {
-    "body-parser": "1.15.2",
+    "body-parser": "1.20.9",
     "config": "^1.26.2",
     "evernote": "1.25.8",
     "express": "4.14.0",

@@ -16,7 +16,7 @@
     "express": "4.14.0",
     "express-session": "1.14.1",
     "opn": "5.1.0",
-    "pug": "2.0.0-beta6",
+    "pug": "3.0.4",
     "tingodb": "0.5.1"
   }
 }

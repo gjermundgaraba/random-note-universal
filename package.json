@@ -13,8 +13,8 @@
     "body-parser": "1.15.2",
     "config": "^1.26.2",
     "evernote": "1.25.8",
-    "express": "4.14.0",
-    "express-session": "1.14.1",
+    "express": "4.22.3",
+    "express-session": "1.19.0",
     "opn": "5.1.0",
     "pug": "2.0.0-beta6",
     "tingodb": "0.5.1"
